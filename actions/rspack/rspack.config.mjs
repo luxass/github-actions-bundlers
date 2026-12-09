@@ -5,6 +5,7 @@ import { resolve } from "node:path";
 export default {
   target: "node",
   mode: "production",
+  devtool: "source-map",
   entry: "./src/index.ts",
   output: {
     path: resolve(import.meta.dirname, "dist"),
