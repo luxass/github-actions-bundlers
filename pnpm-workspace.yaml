@@ -4,60 +4,62 @@ packages:
 catalogs:
   # bunchee specific dependencies
   bunchee-bundler:
-    bunchee: 6.9.4
+    bunchee: 7.1.0
 
   # general dev dependencies
   dev:
-    "@luxass/eslint-config": 7.3.0
-    "@types/node": 22.18.6
-    eslint: 10.0.3
+    "@luxass/eslint-config": 7.4.2
+    "@types/node": 26.6.11
+    eslint: 10.16.0
     eslint-plugin-format: 2.0.1
-    turbo: 2.8.17
-    typescript: 5.9.3
+    turbo: 2.11.13
+    typescript: 6.0.3
 
   # esbuild specific dependencies
   esbuild-bundler:
-    esbuild: 0.27.4
+    esbuild: 0.28.2
 
   # ncc specific dependencies
   ncc-bundler:
-    "@vercel/ncc": 0.38.4
+    "@vercel/ncc": 0.45.0
 
   # prod dependencies
   prod:
-    "@actions/core": 3.0.0
+    "@actions/core": 3.0.1
 
   # rolldown specific dependencies
   rolldown-bundler:
-    rolldown: 1.0.0-rc.9
+    rolldown: 1.4.0
 
   # rollup specific dependencies
   rollup-bundler:
-    "@rollup/plugin-commonjs": 29.0.2
-    "@rollup/plugin-json": 6.1.0
+    "@rollup/plugin-commonjs": 29.1.0
+    "@rollup/plugin-json": 6.2.0
     "@rollup/plugin-node-resolve": 16.0.3
-    "@rollup/plugin-typescript": 12.3.0
-    rollup: 4.59.0
-    tslib: 2.8.1
+    "@rollup/plugin-typescript": 12.3.1
+    rollup: 4.70.0
+    tslib: 2.9.1
 
   # rspack specific dependencies
   rspack-bundler:
-    "@rspack/cli": 1.7.8
-    "@rspack/core": 1.7.8
+    "@rspack/cli": 2.3.6
+    "@rspack/core": 2.3.6
 
   # tsup specific dependencies
   tsup-bundler:
-    tsup: 8.5.1
+    tsup: 9.0.0
 
   # vite specific dependencies
   vite-bundler:
-    vite: 8.0.0
+    vite: 8.4.1
 
   # webpack specific dependencies
   webpack-bundler:
-    ts-loader: 9.5.4
-    webpack: 5.105.4
-    webpack-cli: 7.0.0
+    ts-loader: 9.6.2
+    webpack: 5.113.0
+    webpack-cli: 7.3.1
+
+minimumReleaseAge: 7200
 
 onlyBuiltDependencies:
   - "@swc/core"
